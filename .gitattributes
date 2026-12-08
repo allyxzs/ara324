@@ -1,0 +1,8 @@
+# Força o GitHub a reconhecer o Julia como linguagem principal
+# do projeto (o cálculo de linguagens ficou travado no Makefile,
+# o primeiro arquivo publicado no repositório).
+*.jl linguist-detectable=true
+
+
+
+
