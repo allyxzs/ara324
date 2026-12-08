@@ -2,7 +2,7 @@
 #
 # Módulo principal: inclui todos os submódulos. Só a biblioteca
 # padrão (Base + Sockets + Random + Printf + Test nos testes);
-# nenhum pacote externo.
+# nenhum pacote externo. Julia é a linguagem principal do projeto.
 module ARA324
 
 include("mandelbrot.jl")
