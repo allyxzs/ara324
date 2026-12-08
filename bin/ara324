@@ -1,0 +1,3 @@
+#!/usr/bin/env julia
+# | ARA 324 — launcher: ./bin/ara324 demo
+include(joinpath(@__DIR__, "..", "src", "main.jl"))
